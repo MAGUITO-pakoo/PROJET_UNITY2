@@ -1,0 +1,2 @@
+build/, *.exe, *.o, *.obj, .nkcode
+unity/Library/, unity/Temp/, unity/Obj/, unity/Build/, unity/Logs/
