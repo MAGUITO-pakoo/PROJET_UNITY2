@@ -1,0 +1,2 @@
+assets "texture/vecteezy_pattern-of-black-and-white-hexagons-on-a-flat-surface_79909732" source: www.vecteezy.com (texture de balle)
+script "outils/generer_objets_s2.py" source: gemini (genere certains objets de scene)
