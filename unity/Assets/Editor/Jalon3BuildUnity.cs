@@ -7,7 +7,8 @@ namespace ProjetComparaison.Editor
     {
         private static readonly string[] Scenes =
         {
-            "Assets/Scenes/SampleScene.unity"
+            "Assets/Scenes/SampleScene.unity",
+            "Assets/Scenes/TerrainDetail.unity"
         };
 
         [MenuItem("Projet/Build Jalon 3/Windows")]
