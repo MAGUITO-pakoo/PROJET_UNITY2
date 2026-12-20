@@ -459,6 +459,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: pierre (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1151388028547126963, guid: a269878dddc17a84a904afd3d834ff35, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7476243
+      objectReference: {fileID: 0}
+    - target: {fileID: 1151388028547126963, guid: a269878dddc17a84a904afd3d834ff35, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6641219
+      objectReference: {fileID: 0}
+    - target: {fileID: 1151388028547126963, guid: a269878dddc17a84a904afd3d834ff35, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1151388028547126963, guid: a269878dddc17a84a904afd3d834ff35, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 83.23
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -830,7 +846,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 3373ac9676d4ec7479b32ea427d014c9, type: 2}
+  - {fileID: 2100000, guid: 594f6d519bb69bd4a95ddde311043103, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
